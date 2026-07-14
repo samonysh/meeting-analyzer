@@ -1,0 +1,15 @@
+{
+  "slug": "meetinganalyzer",
+  "title": "Meeting Analyzer",
+  "hex": "#2563EB",
+  "sizes": [
+    16,
+    24,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "generated_by": "logo-svg-generator skill"
+}

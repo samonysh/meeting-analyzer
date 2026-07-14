@@ -1,4 +1,16 @@
 ---
+slug: meeting-analyzer-user-c7fbb74e
+displayName: Meeting Analyzer
+version: 1.0.0
+summary: 输入腾讯会议 / 飞书会议链接，输出结构化 JSON、drawio 概要图、Markdown 与 HTML 会议报告
+license: MIT
+icon: assets/logo/color/logo-256.svg
+iconMono: assets/logo/mono/logo-256.svg
+brandColor: "#2563EB"
+author: samonysh
+homepage: https://github.com/samonysh/meeting-analyzer
+repository: https://github.com/samonysh/meeting-analyzer
+keywords: [meeting, transcript, tencent-meeting, feishu, lark, drawio, llm, skillhub]
 name: "meeting-analyzer"
 description: "会议逐字稿精细化分析工具：输入腾讯会议或飞书会议链接，输出结构化分析 JSON（阶段/关键点/决策/待办/参与者画像）、drawio 概要图与 Markdown/HTML 报告。当用户要分析会议逐字稿、生成会议纪要可视化、提取会议关键内容截图、制作会议总结网页时使用。"
 tags: [会议, 逐字稿, 分析, drawio, 腾讯会议, 飞书会议, 效率]

@@ -1,5 +1,9 @@
 # Meeting Analyzer
 
+<p align="center">
+  <img src="./assets/logo/color/logo-256.svg" alt="Meeting Analyzer" width="128" height="128" />
+</p>
+
 > Turn a Tencent Meeting or Feishu Meeting link into structured analysis JSON, a drawio overview diagram, a Markdown report, and a self-contained HTML page.
 
 English · [中文](./README.md)

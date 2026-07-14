@@ -1,5 +1,9 @@
 # Meeting Analyzer · 会议逐字稿精细化分析工具
 
+<p align="center">
+  <img src="./assets/logo/color/logo-256.svg" alt="Meeting Analyzer" width="128" height="128" />
+</p>
+
 > 输入一条腾讯会议 / 飞书会议链接，产出结构化分析 JSON、drawio 概要图、Markdown 报告与自包含 HTML 网页。
 
 [English](./README.en.md) · 中文
