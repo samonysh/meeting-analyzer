@@ -1,0 +1,45 @@
+{
+  "platform": "tencent_meeting",
+  "meetingId": "m_20260314_demo",
+  "meetingCode": "123456789",
+  "title": "Q2 支付模块上线复盘会",
+  "startTime": "2026-03-14T14:00:00+08:00",
+  "endTime": "2026-03-14T15:12:40+08:00",
+  "language": "zh-CN",
+  "recordingUrl": "https://meeting.tencent.com/record/demo.mp4",
+  "segments": [
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 0, "end_ts": 8, "text": "大家好，今天我们开个 Q2 支付模块上线的复盘会，先过一下议程。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 8, "end_ts": 20, "text": "第一项回顾上线情况，第二项分析延期原因，第三项确认下一阶段任务。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 25, "end_ts": 38, "text": "我们先看上线情况，上周支付模块 v2.3 已经灰度到 30% 的用户。" },
+
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 40, "end_ts": 62, "text": "灰度数据来看，支付成功率从 95% 提升到了 98%，但是退款链路还有问题。" },
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 62, "end_ts": 78, "text": "退款失败的占比大概是 0.3%，主要集中在跨境支付场景。" },
+
+    { "speaker_id": "sp_王五", "speaker_name": "王五", "start_ts": 80, "end_ts": 95, "text": "我有个问题，跨境退款失败是因为什么？是接口对齐的问题还是风控规则？" },
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 96, "end_ts": 120, "text": "主要是接口对齐的问题，第三方网关返回的状态码我们没完全覆盖，这个我来跟进。" },
+
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 130, "end_ts": 155, "text": "好的，接下来分析延期原因。这次比预期晚了两周，大家说一下各自那边的情况。" },
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 160, "end_ts": 190, "text": "接口对齐比预期晚了两周，是延期主因。第三方网关的文档更新了但我们没及时同步。" },
+    { "speaker_id": "sp_赵六", "speaker_name": "赵六", "start_ts": 192, "end_ts": 215, "text": "测试环境不稳定也拖了一周，测试环境的数据库总是挂，影响了回归进度。" },
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 216, "end_ts": 235, "text": "还有灰度节奏比较保守，产品那边要求每步观察 24 小时，所以也多花了几天。" },
+
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 245, "end_ts": 270, "text": "明白了，三个原因：接口对齐、测试环境、灰度保守。那我们决定一下下一步怎么走。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 270, "end_ts": 298, "text": "我决定支付模块灰度提到 100% 的时间推迟到 4 月 15 日，先把退款链路修好。" },
+    { "speaker_id": "sp_王五", "speaker_name": "王五", "start_ts": 300, "end_ts": 318, "text": "同意，但是灰度期间的回滚预案由谁负责？这个需要明确。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 318, "end_ts": 335, "text": "回滚预案由王五负责，本周五前给出方案。" },
+    { "speaker_id": "sp_王五", "speaker_name": "王五", "start_ts": 336, "end_ts": 348, "text": "好的，我来负责回滚预案。" },
+
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 360, "end_ts": 385, "text": "李四负责重新梳理支付接口对齐清单，并且每日同步进度。" },
+    { "speaker_id": "sp_李四", "speaker_name": "李四", "start_ts": 386, "end_ts": 400, "text": "没问题，我会跟进接口对齐的清单。" },
+
+    { "speaker_id": "sp_赵六", "speaker_name": "赵六", "start_ts": 410, "end_ts": 432, "text": "测试环境的问题我来处理，本周内把测试环境数据库迁移到高可用集群。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 435, "end_ts": 460, "text": "好，总结一下。本次复盘确认了三大延期原因，并达成了新的上线时间和三项待办。" },
+    { "speaker_id": "sp_张三", "speaker_name": "张三", "start_ts": 460, "end_ts": 478, "text": "4 月 15 日全量上线，回滚预案本周五前，接口对齐每日同步，测试环境本周修复。会议结束，谢谢大家。" }
+  ],
+  "participants": [
+    { "speaker_id": "sp_张三", "display_name": "张三", "role": "主持人" },
+    { "speaker_id": "sp_李四", "display_name": "李四", "role": "主讲人" },
+    { "speaker_id": "sp_王五", "display_name": "王五", "role": "提问者" },
+    { "speaker_id": "sp_赵六", "display_name": "赵六", "role": "参与者" }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "name": "meeting-analyzer",
+  "version": "1.0.0",
+  "description": "会议逐字稿精细化分析工具：输入腾讯会议 / 飞书会议链接，输出结构化 JSON、drawio 概要图、Markdown / HTML 报告",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "meeting",
+    "transcript",
+    "tencent-meeting",
+    "feishu",
+    "lark",
+    "drawio",
+    "llm",
+    "skill",
+    "skillhub"
+  ],
+  "bin": {
+    "meeting-analyzer": "dist/cli.js"
+  },
+  "files": [
+    "SKILL.md",
+    "scripts",
+    "assets",
+    "README.md",
+    "README.en.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "tsx scripts/src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
